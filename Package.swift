@@ -30,8 +30,8 @@ let package = Package(
         ),
         .binaryTarget(
             name: "TDLibFramework",
-            url: "https://github.com/Swiftgram/TDLibFramework/releases/download/1.8.71-e7ac61dd/TDLibFramework.zip",
-            checksum: "a03c352bacd259dd3206a266dc78031e43f22dcbf4f344f78b11ba78415ed562"
+            url: "https://github.com/Swiftgram/TDLibFramework/releases/download/1.8.71-96f502d3/TDLibFramework.zip",
+            checksum: "f5e7e8f6345ede186ceaf7881cc4f06955d3344e819e76f4179a142d2a7eb131"
         ),
         .testTarget(
             name: "TDLibFrameworkTests",
